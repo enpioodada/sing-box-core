@@ -45,6 +45,6 @@ curl -L https://github.com/enpioodada/sing-box-core/releases/download/sing-box/s
 
 3. 更新 [sing-box reF1nd-Test 版](https://github.com/reF1nd/sing-box/tree/reF1nd-testing) 至 v1.15.0-beta.6-reF1nd.1，发布于 2026-12-27
 
-4. 更新 [sing-box Stable 版](https://github.com/SagerNet/sing-box/tree/stable) 至 v1.14.11，发布于 2026-12-23
+4. 更新 [sing-box Stable 版](https://github.com/SagerNet/sing-box/tree/stable) 至 v1.14.12，发布于 2026-12-28
 
-5. 更新 [sing-box Test 版](https://github.com/SagerNet/sing-box/tree/testing) 至 v1.15.0-beta.6，发布于 2026-12-24
+5. 更新 [sing-box Test 版](https://github.com/SagerNet/sing-box/tree/testing) 至 v1.15.0-beta.7，发布于 2026-12-28
